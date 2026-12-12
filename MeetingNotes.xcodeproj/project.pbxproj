@@ -1,0 +1,793 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E7CEBB733E4763BC19A9A53 /* ProcessingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2A6C917310242BD315E87EC /* ProcessingView.swift */; };
+		102DD9DD1458636A1B0D47AF /* MeetingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C94BA2AF18B433364577877 /* MeetingListView.swift */; };
+		1C547E17BE4A7D44429E29FD /* WatchRemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E238E84D8796274C298840D4 /* WatchRemoteView.swift */; };
+		25E74161E03D51709D948CCC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0783794E68B628DB12D9C50 /* Assets.xcassets */; };
+		2CADEF6C867F0314D9FF6FC7 /* RecordingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B38ACE2825C474AE33439C1 /* RecordingController.swift */; };
+		2F15FCE61A05FB43A55C7831 /* SummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CB25CEB6220F445004D01D0 /* SummaryView.swift */; };
+		301C892C10AE381814E7BAFA /* PlayerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A4CC79732C7B1398450AFF /* PlayerModel.swift */; };
+		303768B8200C7FE6DAB9D0DB /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 85CE9402C2829EFD013FA44F /* Localizable.xcstrings */; };
+		33CAB7702551A94D070A7D75 /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EC3407EA4DEAF67C609CF09 /* TranscriptView.swift */; };
+		3AA4DF18793FF48F2E6D6600 /* AppComposition.swift in Sources */ = {isa = PBXBuildFile; fileRef = E56359495EA58BC8320BF569 /* AppComposition.swift */; };
+		53A4F0C35D6A95654ED51AB3 /* SystemIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 822D2DEC66A856644A0C74E7 /* SystemIntegration.swift */; };
+		596DEE68E16469E2E1C694F5 /* WatchConnector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 954FC4D64C040EA4B2FB0B34 /* WatchConnector.swift */; };
+		5AB7A669B8C1035DC46A4FA2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AFB63762CAE167F332FEAAE /* RootView.swift */; };
+		5DF0DF2AD5DB7332288D5F1D /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40B8811B5F0A2D602EE9C489 /* AppModel.swift */; };
+		680D42488317FCCBA6497C5E /* MeetingKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9002A9E14C00669CA2DB1C93 /* MeetingKit */; };
+		7122ACE3D618405059F27D8A /* MeetingNotesWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F63ED8C66C77499639F252D5 /* MeetingNotesWatch.app */; platformFilters = (ios, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8A7C6596164249C0C8DC2FFC /* MeetingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47392945398F5A7DFB1B32DF /* MeetingDetailView.swift */; };
+		A1A9CD684244293EB39DCB29 /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1652614CF56B5BE899354104 /* WatchLink.swift */; };
+		A21BA05C1BBA827B080E7CE5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC41BE2834D8FA13632ABC12 /* SettingsView.swift */; };
+		B0F32E856A5D41CC56BCC8F2 /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = B52E7906BD6855DBBBE216CD /* Platform.swift */; };
+		B2BE5A9BACCDF5502A35C06F /* WatchIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68AEDFDB52B09665E4CBF796 /* WatchIntents.swift */; };
+		C1C66AA32314BA4DF1A1B7D9 /* RecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200CFFE77D26247E7728F22E /* RecorderView.swift */; };
+		CC48BBCE5FC12991B26E453D /* MeetingNotesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4AFE23E4F1CA882A6F3D226 /* MeetingNotesApp.swift */; };
+		CD2E1521771375658468B474 /* MeetingNotesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8B3D8530FE5C2E2B9D81A1B /* MeetingNotesUITests.swift */; };
+		CDE54967E967FEDEC229461C /* WatchLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1652614CF56B5BE899354104 /* WatchLink.swift */; };
+		D2BDCDF27679E23C5B38AC1A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0E64FF24F7BFBD919907F6FA /* Assets.xcassets */; };
+		D814CFC93CD6BBA37D12471C /* MeetingNotesWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E524F351F102D02697BAD680 /* MeetingNotesWatchApp.swift */; };
+		DB3E047E540E37ED1493EC0D /* PhoneWatchBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1364A2C8BDA4E84037B03071 /* PhoneWatchBridge.swift */; };
+		FE3462315DF2AFDAAF5DDF45 /* DemoMockServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE8A38FF8A3C5684813BFF1 /* DemoMockServer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BBEE55145103500C872E8BE7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7250D62D92DA99ED9C81DD06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F2970EA19667B4EC49D6FC9B;
+			remoteInfo = MeetingNotesWatch;
+		};
+		F987C126E10A9EB44661D0C8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7250D62D92DA99ED9C81DD06 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 027616721B6070705A150A9E;
+			remoteInfo = MeetingNotes;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		80C540835915451D31DBEAE8 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				7122ACE3D618405059F27D8A /* MeetingNotesWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		085C300B97585F9097026C64 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0E64FF24F7BFBD919907F6FA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1364A2C8BDA4E84037B03071 /* PhoneWatchBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWatchBridge.swift; sourceTree = "<group>"; };
+		1652614CF56B5BE899354104 /* WatchLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
+		1B38ACE2825C474AE33439C1 /* RecordingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingController.swift; sourceTree = "<group>"; };
+		200CFFE77D26247E7728F22E /* RecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderView.swift; sourceTree = "<group>"; };
+		3EC3407EA4DEAF67C609CF09 /* TranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptView.swift; sourceTree = "<group>"; };
+		40B8811B5F0A2D602EE9C489 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		47392945398F5A7DFB1B32DF /* MeetingDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingDetailView.swift; sourceTree = "<group>"; };
+		5AFB63762CAE167F332FEAAE /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		5C94BA2AF18B433364577877 /* MeetingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingListView.swift; sourceTree = "<group>"; };
+		5FE8A38FF8A3C5684813BFF1 /* DemoMockServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoMockServer.swift; sourceTree = "<group>"; };
+		61A4CC79732C7B1398450AFF /* PlayerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerModel.swift; sourceTree = "<group>"; };
+		6821B5550EDBE98D66810357 /* MeetingNotesUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MeetingNotesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		68AEDFDB52B09665E4CBF796 /* WatchIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchIntents.swift; sourceTree = "<group>"; };
+		6CB25CEB6220F445004D01D0 /* SummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryView.swift; sourceTree = "<group>"; };
+		822D2DEC66A856644A0C74E7 /* SystemIntegration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemIntegration.swift; sourceTree = "<group>"; };
+		85CE9402C2829EFD013FA44F /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		954FC4D64C040EA4B2FB0B34 /* WatchConnector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnector.swift; sourceTree = "<group>"; };
+		9B8A6BBD022A072C98F8CF21 /* MeetingNotes.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MeetingNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0783794E68B628DB12D9C50 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A4AFE23E4F1CA882A6F3D226 /* MeetingNotesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingNotesApp.swift; sourceTree = "<group>"; };
+		B52E7906BD6855DBBBE216CD /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
+		CC41BE2834D8FA13632ABC12 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CEE72FC5EB00375842AB7986 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D2A6C917310242BD315E87EC /* ProcessingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessingView.swift; sourceTree = "<group>"; };
+		D8B3D8530FE5C2E2B9D81A1B /* MeetingNotesUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingNotesUITests.swift; sourceTree = "<group>"; };
+		E238E84D8796274C298840D4 /* WatchRemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRemoteView.swift; sourceTree = "<group>"; };
+		E524F351F102D02697BAD680 /* MeetingNotesWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingNotesWatchApp.swift; sourceTree = "<group>"; };
+		E56359495EA58BC8320BF569 /* AppComposition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppComposition.swift; sourceTree = "<group>"; };
+		F63ED8C66C77499639F252D5 /* MeetingNotesWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeetingNotesWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F65616D3A5AB91433B2FB064 /* MeetingKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MeetingKit; path = Packages/MeetingKit; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D3A697D23E6702261164F529 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				680D42488317FCCBA6497C5E /* MeetingKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11F71609657772071FEE6DBD /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				1364A2C8BDA4E84037B03071 /* PhoneWatchBridge.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		1A4B20D20D54A7798923C118 /* MeetingDetail */ = {
+			isa = PBXGroup;
+			children = (
+				47392945398F5A7DFB1B32DF /* MeetingDetailView.swift */,
+				61A4CC79732C7B1398450AFF /* PlayerModel.swift */,
+				6CB25CEB6220F445004D01D0 /* SummaryView.swift */,
+				3EC3407EA4DEAF67C609CF09 /* TranscriptView.swift */,
+			);
+			path = MeetingDetail;
+			sourceTree = "<group>";
+		};
+		23F6565EE8D91A763E33C9FE /* Recorder */ = {
+			isa = PBXGroup;
+			children = (
+				200CFFE77D26247E7728F22E /* RecorderView.swift */,
+				1B38ACE2825C474AE33439C1 /* RecordingController.swift */,
+			);
+			path = Recorder;
+			sourceTree = "<group>";
+		};
+		2FB3D1C9EA4546ACF4CCFAE7 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				1A4B20D20D54A7798923C118 /* MeetingDetail */,
+				D7338686EF7B3D795A110A6B /* MeetingList */,
+				4F0269E05F32592ADF55D79F /* Processing */,
+				23F6565EE8D91A763E33C9FE /* Recorder */,
+				D139D2DCB15DE02EEB23EB12 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		4DA71B7D224032F20B1CDB46 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A0783794E68B628DB12D9C50 /* Assets.xcassets */,
+				85CE9402C2829EFD013FA44F /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4F0269E05F32592ADF55D79F /* Processing */ = {
+			isa = PBXGroup;
+			children = (
+				D2A6C917310242BD315E87EC /* ProcessingView.swift */,
+			);
+			path = Processing;
+			sourceTree = "<group>";
+		};
+		7897F87D753AB22DC9D543CE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E56359495EA58BC8320BF569 /* AppComposition.swift */,
+				40B8811B5F0A2D602EE9C489 /* AppModel.swift */,
+				5FE8A38FF8A3C5684813BFF1 /* DemoMockServer.swift */,
+				085C300B97585F9097026C64 /* Info.plist */,
+				A4AFE23E4F1CA882A6F3D226 /* MeetingNotesApp.swift */,
+				B52E7906BD6855DBBBE216CD /* Platform.swift */,
+				5AFB63762CAE167F332FEAAE /* RootView.swift */,
+				822D2DEC66A856644A0C74E7 /* SystemIntegration.swift */,
+				2FB3D1C9EA4546ACF4CCFAE7 /* Features */,
+				4DA71B7D224032F20B1CDB46 /* Resources */,
+				11F71609657772071FEE6DBD /* Watch */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8975A53AAC5920ADB33D3178 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9B8A6BBD022A072C98F8CF21 /* MeetingNotes.app */,
+				6821B5550EDBE98D66810357 /* MeetingNotesUITests.xctest */,
+				F63ED8C66C77499639F252D5 /* MeetingNotesWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9D7A59F82469FC323D6AA9A4 /* AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D8B3D8530FE5C2E2B9D81A1B /* MeetingNotesUITests.swift */,
+			);
+			path = AppUITests;
+			sourceTree = "<group>";
+		};
+		BE129D8B53A36ADB09A7C699 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1652614CF56B5BE899354104 /* WatchLink.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CCD45342409F4C7502C23A34 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				0E64FF24F7BFBD919907F6FA /* Assets.xcassets */,
+				CEE72FC5EB00375842AB7986 /* Info.plist */,
+				E524F351F102D02697BAD680 /* MeetingNotesWatchApp.swift */,
+				954FC4D64C040EA4B2FB0B34 /* WatchConnector.swift */,
+				68AEDFDB52B09665E4CBF796 /* WatchIntents.swift */,
+				E238E84D8796274C298840D4 /* WatchRemoteView.swift */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+		D139D2DCB15DE02EEB23EB12 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				CC41BE2834D8FA13632ABC12 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D7338686EF7B3D795A110A6B /* MeetingList */ = {
+			isa = PBXGroup;
+			children = (
+				5C94BA2AF18B433364577877 /* MeetingListView.swift */,
+			);
+			path = MeetingList;
+			sourceTree = "<group>";
+		};
+		E351E2A001A7B8B87E84F373 = {
+			isa = PBXGroup;
+			children = (
+				7897F87D753AB22DC9D543CE /* App */,
+				9D7A59F82469FC323D6AA9A4 /* AppUITests */,
+				FAC1BE219029964E0AEAA17F /* Packages */,
+				BE129D8B53A36ADB09A7C699 /* Shared */,
+				CCD45342409F4C7502C23A34 /* WatchApp */,
+				8975A53AAC5920ADB33D3178 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FAC1BE219029964E0AEAA17F /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F65616D3A5AB91433B2FB064 /* MeetingKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		027616721B6070705A150A9E /* MeetingNotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7AE0062FDC8590DE5883F0F /* Build configuration list for PBXNativeTarget "MeetingNotes" */;
+			buildPhases = (
+				50A41AED7D25DDF6A3EC3BCA /* Sources */,
+				5E80CFD3C272047E2AEC27D5 /* Resources */,
+				D3A697D23E6702261164F529 /* Frameworks */,
+				80C540835915451D31DBEAE8 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				507C5919FF700D25522BC60E /* PBXTargetDependency */,
+			);
+			name = MeetingNotes;
+			packageProductDependencies = (
+				9002A9E14C00669CA2DB1C93 /* MeetingKit */,
+			);
+			productName = MeetingNotes;
+			productReference = 9B8A6BBD022A072C98F8CF21 /* MeetingNotes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B648747A8B2BB5FFD021747E /* MeetingNotesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9AA6E03B2977D97B21BC6018 /* Build configuration list for PBXNativeTarget "MeetingNotesUITests" */;
+			buildPhases = (
+				CF9B989430B791EFB2943920 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3EAC18D9C635DF3C5659896A /* PBXTargetDependency */,
+			);
+			name = MeetingNotesUITests;
+			packageProductDependencies = (
+			);
+			productName = MeetingNotesUITests;
+			productReference = 6821B5550EDBE98D66810357 /* MeetingNotesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F2970EA19667B4EC49D6FC9B /* MeetingNotesWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE78767D72F0698D37B6BDCB /* Build configuration list for PBXNativeTarget "MeetingNotesWatch" */;
+			buildPhases = (
+				8A309C2CD1D4523AF48B0C06 /* Sources */,
+				CF12B531A7566EE1ACE7B633 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeetingNotesWatch;
+			packageProductDependencies = (
+			);
+			productName = MeetingNotesWatch;
+			productReference = F63ED8C66C77499639F252D5 /* MeetingNotesWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7250D62D92DA99ED9C81DD06 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					027616721B6070705A150A9E = {
+						DevelopmentTeam = QSJ2X775UA;
+						ProvisioningStyle = Manual;
+					};
+					B648747A8B2BB5FFD021747E = {
+						DevelopmentTeam = QSJ2X775UA;
+						ProvisioningStyle = Manual;
+						TestTargetID = 027616721B6070705A150A9E;
+					};
+					F2970EA19667B4EC49D6FC9B = {
+						DevelopmentTeam = QSJ2X775UA;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 864E443AB23A46CB80A1D421 /* Build configuration list for PBXProject "MeetingNotes" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hant",
+			);
+			mainGroup = E351E2A001A7B8B87E84F373;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D7D2EC1421E135EC93564AA2 /* XCLocalSwiftPackageReference "Packages/MeetingKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				027616721B6070705A150A9E /* MeetingNotes */,
+				B648747A8B2BB5FFD021747E /* MeetingNotesUITests */,
+				F2970EA19667B4EC49D6FC9B /* MeetingNotesWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5E80CFD3C272047E2AEC27D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25E74161E03D51709D948CCC /* Assets.xcassets in Resources */,
+				303768B8200C7FE6DAB9D0DB /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF12B531A7566EE1ACE7B633 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2BDCDF27679E23C5B38AC1A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50A41AED7D25DDF6A3EC3BCA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AA4DF18793FF48F2E6D6600 /* AppComposition.swift in Sources */,
+				5DF0DF2AD5DB7332288D5F1D /* AppModel.swift in Sources */,
+				FE3462315DF2AFDAAF5DDF45 /* DemoMockServer.swift in Sources */,
+				8A7C6596164249C0C8DC2FFC /* MeetingDetailView.swift in Sources */,
+				102DD9DD1458636A1B0D47AF /* MeetingListView.swift in Sources */,
+				CC48BBCE5FC12991B26E453D /* MeetingNotesApp.swift in Sources */,
+				DB3E047E540E37ED1493EC0D /* PhoneWatchBridge.swift in Sources */,
+				B0F32E856A5D41CC56BCC8F2 /* Platform.swift in Sources */,
+				301C892C10AE381814E7BAFA /* PlayerModel.swift in Sources */,
+				0E7CEBB733E4763BC19A9A53 /* ProcessingView.swift in Sources */,
+				C1C66AA32314BA4DF1A1B7D9 /* RecorderView.swift in Sources */,
+				2CADEF6C867F0314D9FF6FC7 /* RecordingController.swift in Sources */,
+				5AB7A669B8C1035DC46A4FA2 /* RootView.swift in Sources */,
+				A21BA05C1BBA827B080E7CE5 /* SettingsView.swift in Sources */,
+				2F15FCE61A05FB43A55C7831 /* SummaryView.swift in Sources */,
+				53A4F0C35D6A95654ED51AB3 /* SystemIntegration.swift in Sources */,
+				33CAB7702551A94D070A7D75 /* TranscriptView.swift in Sources */,
+				A1A9CD684244293EB39DCB29 /* WatchLink.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A309C2CD1D4523AF48B0C06 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D814CFC93CD6BBA37D12471C /* MeetingNotesWatchApp.swift in Sources */,
+				596DEE68E16469E2E1C694F5 /* WatchConnector.swift in Sources */,
+				B2BE5A9BACCDF5502A35C06F /* WatchIntents.swift in Sources */,
+				CDE54967E967FEDEC229461C /* WatchLink.swift in Sources */,
+				1C547E17BE4A7D44429E29FD /* WatchRemoteView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF9B989430B791EFB2943920 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD2E1521771375658468B474 /* MeetingNotesUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3EAC18D9C635DF3C5659896A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 027616721B6070705A150A9E /* MeetingNotes */;
+			targetProxy = F987C126E10A9EB44661D0C8 /* PBXContainerItemProxy */;
+		};
+		507C5919FF700D25522BC60E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilters = (
+				ios,
+			);
+			target = F2970EA19667B4EC49D6FC9B /* MeetingNotesWatch */;
+			targetProxy = BBEE55145103500C872E8BE7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		24FC2F039E3F592F25D7CCD1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphone*]" = "App/MeetingNotes-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "App/MeetingNotes-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"OTHER_CODE_SIGN_FLAGS[sdk=macosx*]" = "--timestamp";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyenhsu.MeetingNotes;
+				PRODUCT_NAME = MeetingNotes;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "MeetingNotes AppStore";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		40BBE3A2426EAC1417A04DDA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QSJ2X775UA;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		49BB167524707BDCE9BFBEE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QSJ2X775UA;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		4BCFB064623B26873124FAAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "Apple Distribution";
+				"CODE_SIGN_IDENTITY[sdk=watchsimulator*]" = "-";
+				CODE_SIGN_STYLE = Manual;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyenhsu.MeetingNotes.watchkitapp;
+				PRODUCT_NAME = MeetingNotesWatch;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=watchos*]" = "MeetingNotes Watch AppStore";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		4CC32148B0F748E198295C4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphone*]" = "App/MeetingNotes-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "App/MeetingNotes-macOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"OTHER_CODE_SIGN_FLAGS[sdk=macosx*]" = "--timestamp";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyenhsu.MeetingNotes;
+				PRODUCT_NAME = MeetingNotes;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "MeetingNotes Dev";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8124E9BBD61CA32711E2CD72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=watchsimulator*]" = "-";
+				CODE_SIGN_STYLE = Manual;
+				INFOPLIST_FILE = WatchApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyenhsu.MeetingNotes.watchkitapp;
+				PRODUCT_NAME = MeetingNotesWatch;
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=watchos*]" = "MeetingNotes Watch Dev";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		FE17C7E20BBDD796B5D43425 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyenhsu.MeetingNotesUITests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MeetingNotes;
+			};
+			name = Release;
+		};
+		FF814034B90E49CEDD615988 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wenyenhsu.MeetingNotesUITests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MeetingNotes;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		864E443AB23A46CB80A1D421 /* Build configuration list for PBXProject "MeetingNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40BBE3A2426EAC1417A04DDA /* Debug */,
+				49BB167524707BDCE9BFBEE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9AA6E03B2977D97B21BC6018 /* Build configuration list for PBXNativeTarget "MeetingNotesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF814034B90E49CEDD615988 /* Debug */,
+				FE17C7E20BBDD796B5D43425 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E7AE0062FDC8590DE5883F0F /* Build configuration list for PBXNativeTarget "MeetingNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CC32148B0F748E198295C4F /* Debug */,
+				24FC2F039E3F592F25D7CCD1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE78767D72F0698D37B6BDCB /* Build configuration list for PBXNativeTarget "MeetingNotesWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8124E9BBD61CA32711E2CD72 /* Debug */,
+				4BCFB064623B26873124FAAF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D7D2EC1421E135EC93564AA2 /* XCLocalSwiftPackageReference "Packages/MeetingKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/MeetingKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9002A9E14C00669CA2DB1C93 /* MeetingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MeetingKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7250D62D92DA99ED9C81DD06 /* Project object */;
+}

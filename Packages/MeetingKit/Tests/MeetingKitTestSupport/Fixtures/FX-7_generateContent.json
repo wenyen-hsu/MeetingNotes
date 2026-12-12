@@ -1,0 +1,29 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "欸，等一下，我們先去捷運市政府站旁邊的便利商店買珍奶，待回來把這個 bug 修掉。昨天在板橋跟客戶開會，他一直說這個軟體很雷，後來才發現只是網路斷線。週末我想去九份走走，順便吃個芋圓，你要不要一起？",
+            "audioTranscription": {
+              "text": "欸，等一下，我們先去捷運市政府站旁邊的便利商店買珍奶，待回來把這個 bug 修掉。昨天在板橋跟客戶開會，他一直說這個軟體很雷，後來才發現只是網路斷線。週末我想去九份走走，順便吃個芋圓，你要不要一起？",
+              "languageCode": "zh"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 547,
+    "candidatesTokenCount": 72,
+    "totalTokenCount": 619,
+    "promptTokensDetails": [ { "modality": "AUDIO", "tokenCount": 547 } ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-transcribe-1",
+  "responseId": "JJgba6rYPLnBxdIPoPvJ8AU"
+}

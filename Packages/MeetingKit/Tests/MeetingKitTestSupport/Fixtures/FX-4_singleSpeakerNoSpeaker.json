@@ -1,0 +1,13 @@
+{
+  "text": "欸，等一下，我們我們",
+  "annotations": [
+    {"start_index":0,"end_index":6,"text":"欸，","start_offset":"0.360s","end_offset":"0.760s","language_code":"zh","type":"word_info"},
+    {"start_index":6,"end_index":9,"text":"等","start_offset":"0.760s","end_offset":"1s","language_code":"zh","type":"word_info"},
+    {"start_index":9,"end_index":12,"text":"一","start_offset":"1s","end_offset":"1.120s","language_code":"zh","type":"word_info"},
+    {"start_index":12,"end_index":18,"text":"下，","start_offset":"1.120s","end_offset":"1.680s","language_code":"zh","type":"word_info"},
+    {"start_index":18,"end_index":21,"text":"我","start_offset":"1.680s","end_offset":"1.800s","language_code":"zh","type":"word_info"},
+    {"start_index":21,"end_index":24,"text":"們","start_offset":"1.800s","end_offset":"1.853s","language_code":"zh","type":"word_info"},
+    {"start_index":24,"end_index":27,"text":"我","start_offset":"1.853s","end_offset":"1.907s","language_code":"zh","type":"word_info"},
+    {"start_index":27,"end_index":30,"text":"們","start_offset":"1.907s","end_offset":"1.960s","language_code":"zh","type":"word_info"}
+  ]
+}
