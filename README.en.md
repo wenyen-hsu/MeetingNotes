@@ -18,6 +18,10 @@
 
 ---
 
+## Download
+
+**macOS (Apple Silicon, macOS 14+)**: grab the signed & notarized `MeetingNotes-macOS.zip` from the [Releases page](https://github.com/wenyen-hsu/MeetingNotes/releases/latest), unzip, and drag into Applications. For iPhone/iPad/Apple Watch, build from source (see below).
+
 ## What it does
 
 MeetingNotes is a **bring-your-own-key (BYOK)** meeting transcription and summarization tool:

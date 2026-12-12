@@ -18,6 +18,10 @@
 
 ---
 
+## 下載
+
+**macOS（Apple Silicon，macOS 14+）**：[Releases 頁面](https://github.com/wenyen-hsu/MeetingNotes/releases/latest)下載已簽章公證的 `MeetingNotes-macOS.zip`，解壓後拖進「應用程式」即可。iPhone／iPad／Apple Watch 版請從原始碼建置（見下文）。
+
 ## 這是什麼
 
 「會議紀錄」是一個**自備金鑰（BYOK）**的會議轉錄與摘要工具：
